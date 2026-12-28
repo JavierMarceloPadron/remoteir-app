@@ -1,6 +1,6 @@
 {
- "codigo": 13,
- "nombre": "2.2",
- "apk": "RemoteIR-TV-2.2.apk",
- "notas": "Mis controles ahora muestra la imagen de cada control. Agregar control deja elegir entre manualmente o por internet. Botones ovalados corregidos."
+ "codigo": 14,
+ "nombre": "2.3",
+ "apk": "RemoteIR-TV-2.3.apk",
+ "notas": "En Vista plana, las teclas se hunden al oprimirlas."
 }
