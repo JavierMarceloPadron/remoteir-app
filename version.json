@@ -1,6 +1,6 @@
 {
- "codigo": 14,
- "nombre": "2.3",
- "apk": "RemoteIR-TV-2.3.apk",
- "notas": "En Vista plana, las teclas se hunden al oprimirlas."
+ "codigo": 15,
+ "nombre": "2.4",
+ "apk": "RemoteIR-TV-2.4.apk",
+ "notas": "La app identifica sola el control original por sus códigos. Ahora trae 56 modelos con foto. Se quitó adjuntar imágenes."
 }
