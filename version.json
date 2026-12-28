@@ -1,6 +1,6 @@
 {
- "codigo": 15,
- "nombre": "2.4",
- "apk": "RemoteIR-TV-2.4.apk",
- "notas": "La app identifica sola el control original por sus códigos. Ahora trae 56 modelos con foto. Se quitó adjuntar imágenes."
+ "codigo": 16,
+ "nombre": "2.5",
+ "apk": "RemoteIR-TV-2.5.apk",
+ "notas": "23 controles nuevos con foto: Hisense, TCL, Vizio e Hitachi. Tus controles guardados toman su foto solos."
 }
