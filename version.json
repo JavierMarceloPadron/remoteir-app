@@ -1,6 +1,6 @@
 {
- "codigo": 11,
- "nombre": "2.0",
- "apk": "RemoteIR-TV-2.0.apk",
- "notas": "Vistas Original y Plana en todos los controles, también en los guardados."
+ "codigo": 12,
+ "nombre": "2.1",
+ "apk": "RemoteIR-TV-2.1.apk",
+ "notas": "Botones reacomodados arriba del control e icono para editar el nombre."
 }
