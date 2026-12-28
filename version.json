@@ -1,6 +1,6 @@
 {
- "codigo": 21,
- "nombre": "2.10",
- "apk": "RemoteIR-TV-2.10.apk",
- "notas": "Buscar modelos en internet y los Roku TV ahora son parte de Premium. Para activarlo, toca la corona."
+ "codigo": 22,
+ "nombre": "2.11",
+ "apk": "RemoteIR-TV-2.11.apk",
+ "notas": "El led del control enciende al oprimir una tecla. En Mis controles, deja oprimido un control y arrástralo para cambiar el orden."
 }
