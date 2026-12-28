@@ -1,6 +1,6 @@
 {
- "codigo": 12,
- "nombre": "2.1",
- "apk": "RemoteIR-TV-2.1.apk",
- "notas": "Botones reacomodados arriba del control e icono para editar el nombre."
+ "codigo": 13,
+ "nombre": "2.2",
+ "apk": "RemoteIR-TV-2.2.apk",
+ "notas": "Mis controles ahora muestra la imagen de cada control. Agregar control deja elegir entre manualmente o por internet. Botones ovalados corregidos."
 }
