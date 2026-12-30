@@ -1,6 +1,6 @@
 {
- "codigo": 24,
- "nombre": "2.13",
- "apk": "RemoteIR-TV-2.13.apk",
- "notas": "El código de cada control se ve debajo de su nombre y su variante."
+ "codigo": 25,
+ "nombre": "2.14",
+ "apk": "RemoteIR-TV-2.14.apk",
+ "notas": "Copiar todas de corrido: la app dicta cada tecla y la envía sola a tu control con autoaprendizaje."
 }
