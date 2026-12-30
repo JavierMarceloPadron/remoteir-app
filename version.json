@@ -1,6 +1,6 @@
 {
- "codigo": 22,
- "nombre": "2.11",
- "apk": "RemoteIR-TV-2.11.apk",
- "notas": "El led del control enciende al oprimir una tecla. En Mis controles, deja oprimido un control y arrástralo para cambiar el orden."
+ "codigo": 23,
+ "nombre": "2.12",
+ "apk": "RemoteIR-TV-2.12.apk",
+ "notas": "Copiar a un control con autoaprendizaje: ahora hay cuatro formas de enviar la señal, por si el control no la aprende."
 }
