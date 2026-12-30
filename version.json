@@ -1,6 +1,6 @@
 {
- "codigo": 27,
- "nombre": "2.16",
- "apk": "RemoteIR-TV-2.16.apk",
- "notas": "Arreglar una tecla que no funciona, sin cambiar las demás. Copiar a otro control ahora manda la misma señal que al tocar el control."
+ "codigo": 28,
+ "nombre": "2.17",
+ "apk": "RemoteIR-TV-2.17.apk",
+ "notas": "Copiar todas de corrido: repite cada señal hasta que tocas «Ya parpadeó», para no saltarse ninguna tecla."
 }
