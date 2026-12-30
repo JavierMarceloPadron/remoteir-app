@@ -1,6 +1,6 @@
 {
- "codigo": 29,
- "nombre": "2.18",
- "apk": "RemoteIR-TV-2.18.apk",
- "notas": "Enseña a tu control con autoaprendizaje desde la vista del control: las teclas copiadas quedan en verde, y si una no funciona, a la tercera cambia de código."
+ "codigo": 30,
+ "nombre": "2.19",
+ "apk": "RemoteIR-TV-2.19.apk",
+ "notas": "Enseñar a otro control ahora manda lo mismo que la vista normal. Si la TV no le responde, toca «Probar otro código»."
 }
