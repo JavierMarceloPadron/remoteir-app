@@ -1,6 +1,6 @@
 {
- "codigo": 28,
- "nombre": "2.17",
- "apk": "RemoteIR-TV-2.17.apk",
- "notas": "Copiar todas de corrido: repite cada señal hasta que tocas «Ya parpadeó», para no saltarse ninguna tecla."
+ "codigo": 29,
+ "nombre": "2.18",
+ "apk": "RemoteIR-TV-2.18.apk",
+ "notas": "Enseña a tu control con autoaprendizaje desde la vista del control: las teclas copiadas quedan en verde, y si una no funciona, a la tercera cambia de código."
 }
