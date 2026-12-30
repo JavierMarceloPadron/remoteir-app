@@ -1,6 +1,6 @@
 {
- "codigo": 25,
- "nombre": "2.14",
- "apk": "RemoteIR-TV-2.14.apk",
- "notas": "Copiar todas de corrido: la app dicta cada tecla y la envía sola a tu control con autoaprendizaje."
+ "codigo": 26,
+ "nombre": "2.15",
+ "apk": "RemoteIR-TV-2.15.apk",
+ "notas": "Si tu control con autoaprendizaje no aprende, la app busca sola la forma de enviar que sí entiende."
 }
