@@ -1,6 +1,6 @@
 {
- "codigo": 23,
- "nombre": "2.12",
- "apk": "RemoteIR-TV-2.12.apk",
- "notas": "Copiar a un control con autoaprendizaje: ahora hay cuatro formas de enviar la señal, por si el control no la aprende."
+ "codigo": 24,
+ "nombre": "2.13",
+ "apk": "RemoteIR-TV-2.13.apk",
+ "notas": "El código de cada control se ve debajo de su nombre y su variante."
 }
