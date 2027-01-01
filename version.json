@@ -1,6 +1,6 @@
 {
- "codigo": 30,
- "nombre": "2.19",
- "apk": "RemoteIR-TV-2.19.apk",
- "notas": "Enseñar a otro control ahora manda lo mismo que la vista normal. Si la TV no le responde, toca «Probar otro código»."
+ "codigo": 31,
+ "nombre": "2.20",
+ "apk": "RemoteIR-TV-2.20.apk",
+ "notas": "Ya controla bocinas, barras de sonido y estéreos de 133 marcas: toca + y elige «Agregar manualmente una bocina o equipo de sonido»."
 }
